@@ -1,0 +1,41 @@
+{
+  "overall": {
+    "trades": 211224,
+    "unique_accounts": 32,
+    "avg_size_tokens": 4623.364978782207,
+    "avg_size_usd": 5639.4512103738225,
+    "avg_execution_price": 11414.723349993757,
+    "win_rate_%": 41.12648183918494,
+    "avg_closed_pnl": 48.74900079269401,
+    "median_closed_pnl": 0.0,
+    "p95_loss": -5.321007599999999,
+    "p95_gain": 165.7888938999989,
+    "total_notional_usd": 1191187442.4600003
+  },
+  "fear": {
+    "trades": 16195,
+    "unique_accounts": 29,
+    "avg_size_tokens": 3110.736184221103,
+    "avg_size_usd": 5511.246131522074,
+    "avg_execution_price": 6668.118876444846,
+    "win_rate_%": 36.90027786353813,
+    "avg_closed_pnl": 110.13433276968202,
+    "median_closed_pnl": 0.0,
+    "p95_loss": -2.272202099999998,
+    "p95_gain": 256.82846039999976,
+    "total_notional_usd": 89254631.1
+  },
+  "greed": {
+    "trades": 16913,
+    "unique_accounts": 30,
+    "avg_size_tokens": 15438.515625258207,
+    "avg_size_usd": 4450.397682847514,
+    "avg_execution_price": 8857.990481646608,
+    "win_rate_%": 47.478271152368,
+    "avg_closed_pnl": 104.44783351339207,
+    "median_closed_pnl": 0.0,
+    "p95_loss": -2.05301,
+    "p95_gain": 325.6162707999999,
+    "total_notional_usd": 75269576.01
+  }
+}
